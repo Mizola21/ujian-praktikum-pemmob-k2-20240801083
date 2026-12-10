@@ -1,0 +1,20 @@
+{
+  "@@locale": "en",
+  "appTitle": "Study Room Booking",
+  "bookRoom": "Book Room",
+  "cancelBooking": "Cancel Booking",
+  "bookingSummary": "Booking Summary",
+  "bookerName": "Booker Name",
+  "roomName": "Room Name",
+  "notes": "Notes",
+  "bookedRooms": "Booked Rooms",
+  "location": "Location",
+  "darkMode": "Dark Mode",
+  "enterBookerName": "Enter booker name",
+  "profileSettings": "Profile and Settings",
+  "language": "Language",
+  "enterPortal": "Enter Booking Portal",
+  "getLocation": "Get Location",
+  "available": "Available",
+  "booked": "Booked"
+}

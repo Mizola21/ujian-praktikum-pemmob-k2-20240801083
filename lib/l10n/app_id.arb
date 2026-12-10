@@ -1,0 +1,20 @@
+{
+  "@@locale": "id",
+  "appTitle": "Reservasi Ruang Diskusi",
+  "bookRoom": "Pesan Ruang",
+  "cancelBooking": "Batalkan Reservasi",
+  "bookingSummary": "Ringkasan Reservasi",
+  "bookerName": "Nama Pemesan",
+  "roomName": "Nama Ruang",
+  "notes": "Keterangan",
+  "bookedRooms": "Ruang Dipesan",
+  "location": "Lokasi",
+  "darkMode": "Mode Gelap",
+  "enterBookerName": "Masukkan nama pemesan",
+  "profileSettings": "Profil dan Pengaturan",
+  "language": "Bahasa",
+  "enterPortal": "Masuk Portal Reservasi",
+  "getLocation": "Ambil Lokasi",
+  "available": "Tersedia",
+  "booked": "Dipesan"
+}
